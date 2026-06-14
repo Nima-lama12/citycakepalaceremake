@@ -247,6 +247,9 @@ section { padding: 7rem 4rem; }
   background: linear-gradient(160deg, rgba(59,31,20,.8), rgba(42,18,8,.6));
 }
 .highlight-icon { font-size: 2.4rem; margin-bottom: 1.1rem; display: block; }
+.highlight-icon-img {
+  height: 150px;
+}
 .highlight-card h3 {
   font-family: 'Playfair Display', serif;
   font-size: 1.25rem; color: var(--cream); margin-bottom: .7rem;
